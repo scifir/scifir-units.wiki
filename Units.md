@@ -1,0 +1,53 @@
+Units is the name of the module of units of MagickScience. Their goal is to allow to the developer to work with scalar units and vector units without having to concern with all the conversion of dimensions, the projection of the vectors, and any other math related to the common use of units.
+
+In general terms, MagickScience Units is composed of the following structure of classes:
+* unit (abstract class): base class of units.
+* scalar_unit (abstract class): inherits unit.
+* vector_unit (abstract class): inherits unit and hyper_spherical_coordinates.
+* auto_unit (normal class): inherits unit: Has their own real dimensions and doesn't allows to change them after instantiating it.
+* auto_scalar (normal class): inherits auto_unit and scalar_unit.
+* auto_vector (normal class): inherits auto_unit and vector_unit.
+* scalar_unit_crtp<T> (template class): used to create new scalar units, to evade to used auto_scalar. Explained below.
+* vector_unit_crtp<T> (template class): as scalar_unit_crtp<T> but for vector units.
+
+Additional to that, MagickScience Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. The basic units covered are:
+* length [m]
+* mass [g]
+* time [s]
+* charge [C]
+* temperature [K]
+* mole [mol]
+* data [B]
+* light [cd]
+
+These are, also, the 8 basic dimensions around which all the other units are constructed (as is common knowledge on science). There's a huge amount of more units covered, explained later.
+
+The use of the scalar units is very simple. An example explains it fully (using the scalar unit length):
+    using namespace physics::units;
+    /* ... */
+    length a = 100_m;
+    length b = 50_m;
+    wcout << (a + b);
+    wcout << (a - b);
+    wcout << (a * b);
+    wcout << (a / b);
+    wcout << (a ^ 2);
+
+The output will be, as can be deduced: 150 [m], 50 [m], 5000 [m2], 2 [empty], 10000 [m2]. The sum, substraction, multiplication, division and pow give for scalar units the expected result that is already defined on science, it doesn't change. vector units also gives the sum, substraction, dot product and cross product of vectors defined inside math.
+
+There are more characteristics for scalar units and vector units: assignment operators (+=, -=, etc), comparison operators (<, >, <=, ==, etc), increment / decrement, abbreviations, unit conversion, among many others, all explained later.
+
+The first additional topic to know about scalar units and vector units is the way to define functions with them. They're always a reference inside the parameters of the function that uses them (or a const-reference):
+
+    void some_function_with_scalar_units(const scalar_unit& a, const scalar_unit& b)
+    {
+        /* ... */
+    }
+
+As seen above, because scalar_unit is an abstract class it has to be declared as a reference inside the function declaration, it can never be instantiated as a normal class. For vector units it's the same:
+
+    void some_function_with_vector_units(const vector_unit& a, const vector_unit& b)
+    {
+        /* ... */
+    }
+
