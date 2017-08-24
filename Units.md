@@ -10,7 +10,8 @@ In general terms, MagickScience Units is composed of the following structure of 
 * scalar_unit_crtp<T> (template class): used to create new scalar units, to evade to used auto_scalar. Explained below.
 * vector_unit_crtp<T> (template class): as scalar_unit_crtp<T> but for vector units.
 
-Additional to that, MagickScience Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. The basic units covered are:
+## Basic units and basic dimensions
+Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. The basic units covered are:
 * length [m]
 * mass [g]
 * time [s]
@@ -22,6 +23,7 @@ Additional to that, MagickScience Units allows to create distance, length, mole,
 
 These are, also, the 8 basic dimensions around which all the other units are constructed (as is common knowledge on science). There's a huge amount of more units covered, explained later.
 
+## Quick example
 The use of the scalar units is very simple. An example explains it fully (using the scalar unit length):
     using namespace physics::units;
     /* ... */
@@ -37,6 +39,7 @@ The output will be, as can be deduced: 150 [m], 50 [m], 5000 [m2], 2 [empty], 10
 
 There are more characteristics for scalar units and vector units: assignment operators (+=, -=, etc), comparison operators (<, >, <=, ==, etc), increment / decrement, abbreviations, unit conversion, among many others, all explained later.
 
+## Working with units
 The first additional topic to know about scalar units and vector units is the way to define functions with them. They're always a reference inside the parameters of the function that uses them (or a const-reference):
 
     void some_function_with_scalar_units(const scalar_unit& a, const scalar_unit& b)
@@ -52,3 +55,12 @@ As seen above, because scalar_unit is an abstract class it has to be declared as
     }
 
 It's never needed to use scalar_unit_crtp<T> and vector_unit_crtp<T> as a parameter. The reason of that is, besides of those classes being a template-class, the fact that if that's done then auto_scalar and auto_vector will not work inside that function, and those classes are needed if there isn't a specific unit class of some dimension (as length, velocity, as any other unit class are). Because of a similar reason, auto_scalar and auto_vector can't be part of a function signature, because then that function won't allow normal units as length and velocity, to be passed as parameters there.
+
+If it's needed to have a function that works with scalar units and vector units at the same time, it's needed to use a unit class parameter there. An example of that is:
+
+    void some_function_with_vector_and_scalar_units(const unit& a, const unit& b)
+    {
+        /* ... */
+    }
+
+This example function allows both scalar and vector units to be used inside.
