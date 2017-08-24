@@ -11,13 +11,13 @@ In general terms, MagickScience Units is composed of the following structure of 
 * vector_unit_crtp<T> (template class): as scalar_unit_crtp<T> but for vector units.
 
 Additional to that, MagickScience Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. The basic units covered are:
-* length
-* mass
-* time
-* charge
-* temperature
-* mole
-* data
-* light
+* length [m]
+* mass [g]
+* time [s]
+* charge [C]
+* temperature [K]
+* mole [mol]
+* data [B]
+* light [cd]
 
-There's a huge amount of more units covered, explained later.
+As science needs, there's a huge amount of more units covered, explained later.
