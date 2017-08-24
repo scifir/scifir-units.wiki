@@ -1,3 +1,4 @@
+## Introduction
 Units is the name of the module of units of MagickScience. Their goal is to allow to the developer to work with scalar units and vector units without having to concern with all the conversion of dimensions, the projection of the vectors, and any other math related to the common use of units.
 
 In general terms, MagickScience Units is composed of the following structure of classes:
@@ -25,6 +26,7 @@ These are, also, the 8 basic dimensions around which all the other units are con
 
 ## Quick example
 The use of the scalar units is very simple. An example explains it fully (using the scalar unit length):
+
     using namespace physics::units;
     /* ... */
     length a = 100_m;
@@ -39,7 +41,7 @@ The output will be, as can be deduced: 150 [m], 50 [m], 5000 [m2], 2 [empty], 10
 
 There are more characteristics for scalar units and vector units: assignment operators (+=, -=, etc), comparison operators (<, >, <=, ==, etc), increment / decrement, abbreviations, unit conversion, among many others, all explained later.
 
-## Working with units
+## User-defined functions of units
 The first additional topic to know about scalar units and vector units is the way to define functions with them. They're always a reference inside the parameters of the function that uses them (or a const-reference):
 
     void some_function_with_scalar_units(const scalar_unit& a, const scalar_unit& b)
