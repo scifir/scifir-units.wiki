@@ -41,7 +41,7 @@ The output will be, as can be deduced: 150 [m], 50 [m], 5000 [m2], 2 [empty], 10
 
 There are more characteristics for scalar units and vector units: assignment operators (+=, -=, etc), comparison operators (<, >, <=, ==, etc), increment / decrement, abbreviations, unit conversion, among many others, all explained later.
 
-## User-defined functions of units
+## User-defined functions
 The first additional topic to know about scalar units and vector units is the way to define functions with them. They're always a reference inside the parameters of the function that uses them (or a const-reference):
 
     void some_function_with_scalar_units(const scalar_unit& a, const scalar_unit& b)
