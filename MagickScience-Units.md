@@ -9,6 +9,7 @@ In general terms, MagickScience Units is composed of the following structure of 
 * auto_vector (normal class): inherits auto_unit and vector_unit.
 * scalar_unit_crtp<T> (template class): used to create new scalar units, to evade to used auto_scalar. Explained below.
 * vector_unit_crtp<T> (template class): as scalar_unit_crtp<T> but for vector units.
+
 Additional to that, MagickScience Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. The basic units covered are:
 * length
 * mass
