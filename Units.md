@@ -51,3 +51,4 @@ As seen above, because scalar_unit is an abstract class it has to be declared as
         /* ... */
     }
 
+It's never needed to use scalar_unit_crtp<T> and vector_unit_crtp<T> as a parameter. The reason of that is, besides of those classes being a template-class, the fact that if that's done then auto_scalar and auto_vector will not work inside that function, and those classes are needed if there isn't a specific unit class of some dimension (as length, velocity, as any other unit class are). Because of a similar reason, auto_scalar and auto_vector can't be part of a function signature, because then that function won't allow normal units as length and velocity, to be passed as parameters there.
