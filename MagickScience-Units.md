@@ -20,4 +20,4 @@ Additional to that, MagickScience Units allows to create distance, length, mole,
 * data [B]
 * light [cd]
 
-As science needs, there's a huge amount of more units covered, explained later.
+These are, also, the 8 basic dimensions around which all the other units are constructed (as is common knowledge on science). There's a huge amount of more units covered, explained later.
