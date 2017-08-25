@@ -11,7 +11,7 @@ In general terms, MagickScience Units is composed of the following structure of 
 * scalar_unit_crtp<T> (template class): used to create new scalar units, to evade to used auto_scalar. Explained below.
 * vector_unit_crtp<T> (template class): as scalar_unit_crtp<T> but for vector units.
 
-## Basic units and basic dimensions
+## Basic units and dimensions
 Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. The basic units covered are:
 * length [m]
 * mass [g]
@@ -41,7 +41,37 @@ The output will be, as can be deduced: 150 [m], 50 [m], 5000 [m2], 2 [empty], 10
 
 There are more characteristics for scalar units and vector units: assignment operators (+=, -=, etc), comparison operators (<, >, <=, ==, etc), increment / decrement, abbreviations, unit conversion, among many others, all explained later.
 
-## User-defined functions
+## How to use Units
+### Initialization
+A scalar unit can be instantiated by two different ways:
+
+    length a = 100_m;
+    length a ("100 m");
+
+A vector unit can be instantiated also by two different ways. An example for a 3D vector unit is:
+
+    velocity a (100 _m/_s, 10, 50);
+    velocity a ("100 m/s", 10, 50);
+
+The recommended way is to use the literals (like _m and _s) for the cases of one dimension, and the string initialization for the cases of two or more dimensions, because, as illustrated on the example, to use two or more literals gives a worst sintaxis.
+
+The value of the unit can also be calculated during initialization, as this example shows:
+
+    density a = 100_m^3/50_g;
+
+The density of the example will be 2 m^3/g.
+
+### Display of units
+
+### Use of abbreviations
+
+### Arithmetic operations
+
+### Comparison operations
+
+### Conversion of non-SI units
+
+### User-defined functions
 The first additional topic to know about scalar units and vector units is the way to define functions with them. They're always a reference inside the parameters of the function that uses them (or a const-reference):
 
     void some_function_with_scalar_units(const scalar_unit& a, const scalar_unit& b)
@@ -66,3 +96,9 @@ If it's needed to have a function that works with scalar units and vector units 
     }
 
 This example function allows both scalar and vector units to be used inside.
+
+## Abbreviation list
+
+## Units list
+
+## User-defined units
