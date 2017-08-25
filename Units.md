@@ -15,14 +15,17 @@ In general terms, Units is composed of the following structure of classes:
 
 ## Basic units and dimensions
 Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. There are all the basic units covered for that purpose, and are the following:
-* length [m]
-* mass [g]
-* time [s]
-* charge [C]
-* temperature [K]
-* mole [mol]
-* data [B]
-* light [cd]
+
+| Units       | Dimensions | Type   |
+| ----------- | :--------: | :----: |
+| length      | m          | scalar |
+| mass        | g          | scalar |
+| time        | s          | scalar |
+| charge      | C          | scalar |
+| temperature | K          | scalar |
+| mole        | mol        | scalar |
+| data        | B          | scalar |
+| light       | cd         | scalar |
 
 These are, also, the 8 basic dimensions around which all the other units are constructed (as is common knowledge on science). There's a huge amount of more units covered, explained later.
 
