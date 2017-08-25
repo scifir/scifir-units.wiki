@@ -98,7 +98,7 @@ The first additional topic to know about scalar units and vector units is the wa
 ```cpp
 void some_function_with_scalar_units(const scalar_unit& a, const scalar_unit& b)
 {
-/* ... */
+    /* ... */
 }
 ```
 
@@ -107,7 +107,7 @@ As seen above, because scalar_unit is an abstract class it has to be declared as
 ```cpp
 void some_function_with_vector_units(const vector_unit& a, const vector_unit& b)
 {
-/* ... */
+    /* ... */
 }
 ```
 
@@ -118,7 +118,7 @@ If it's needed to have a function that works with scalar units and vector units 
 ```cpp
 void some_function_with_vector_and_scalar_units(const unit& a, const unit& b)
 {
-/* ... */
+    /* ... */
 }
 ```
 
