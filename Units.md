@@ -14,7 +14,7 @@ In general terms, Units is composed of the following structure of classes:
 * vector_unit_crtp<T> (template class): as scalar_unit_crtp<T> but for vector units.
 
 ## Basic units and dimensions
-Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. The basic units covered are:
+Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. There are all the basic units covered for that purpose, and are the following:
 * length [m]
 * mass [g]
 * time [s]
