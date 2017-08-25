@@ -29,8 +29,6 @@ Units allows to create distance, length, mole, velocity, and any other scalar un
 
 These are, also, the 8 basic dimensions around which all the other units are constructed (as is common knowledge on science). There's a huge amount of more units covered, explained later.
 
-### Dimensions list
-
 ## Quick example
 The use of the scalar units is very simple. An example explains it fully (using the scalar unit length):
 
