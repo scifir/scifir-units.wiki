@@ -1,0 +1,2 @@
+## Introduction
+The mind of units is the concept, related to the Units module, of thinking about units on the real life, in order to don't have to calculate every unit wanted if it's not needed to have a 100% of precision. Those kind of situations are very common in real life.
