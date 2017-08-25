@@ -97,8 +97,10 @@ If it's needed to have a function that works with scalar units and vector units 
 
 This example function allows both scalar and vector units to be used inside.
 
-## Abbreviation list
+### Creation of new units
+
+## Abbreviations list
 
 ## Units list
 
-## Creation of new units
+## Conversion list
