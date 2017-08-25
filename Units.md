@@ -101,4 +101,4 @@ This example function allows both scalar and vector units to be used inside.
 
 ## Units list
 
-## User-defined units
+## Creation of new units
