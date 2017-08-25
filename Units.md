@@ -1,7 +1,9 @@
 ## Introduction
-Units is the name of the module of units of MagickScience. Their goal is to allow to the developer to work with scalar units and vector units without having to concern with all the conversion of dimensions, the projection of the vectors, and any other math related to the common use of units.
+Units is the name of the module of units of MagickScience. Inside MagickScience, it's referred as Units (with the uppercase U), and outside MagickScience it can be referred as MagickScience Units in order to don't use a confuse term.
 
-In general terms, MagickScience Units is composed of the following structure of classes:
+The goal of Units is to allow the developer to work with scalar units and vector units without having to concern with all the conversion of dimensions, the projection of the vectors, and any other math related to the common use of units.
+
+In general terms, Units is composed of the following structure of classes:
 * unit (abstract class): base class of units.
 * scalar_unit (abstract class): inherits unit.
 * vector_unit (abstract class): inherits unit and hyper_spherical_coordinates.
@@ -23,6 +25,8 @@ Units allows to create distance, length, mole, velocity, and any other scalar un
 * light [cd]
 
 These are, also, the 8 basic dimensions around which all the other units are constructed (as is common knowledge on science). There's a huge amount of more units covered, explained later.
+
+### Dimensions list
 
 ## Quick example
 The use of the scalar units is very simple. An example explains it fully (using the scalar unit length):
