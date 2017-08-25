@@ -46,6 +46,13 @@ The output will be, as can be deduced: 150 [m], 50 [m], 5000 [m2], 2 [empty], 10
 There are more characteristics for scalar units and vector units: assignment operators (+=, -=, etc), comparison operators (<, >, <=, ==, etc), increment / decrement, abbreviations, unit conversion, among many others, all explained later.
 
 ## How to use Units
+### The header
+The header of Units is at the root folder of MagickScience, then it's just needed to include it as follows:
+
+    #include "MagickScience/units.hpp"
+
+It's needed also to have included MagickScience inside the toolchain.
+
 ### Initialization
 A scalar unit can be instantiated by two different ways:
 
