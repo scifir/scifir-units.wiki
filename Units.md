@@ -51,26 +51,34 @@ There are more characteristics for scalar units and vector units: assignment ope
 ### The header
 The header of Units is at the root folder of MagickScience, then it's just needed to include it as follows:
 
-    #include "MagickScience/units.hpp"
+```cpp
+#include "MagickScience/units.hpp"
+```
 
 It's needed also to have included MagickScience inside the toolchain.
 
 ### Initialization
 A scalar unit can be instantiated by two different ways:
 
-    length a = 100_m;
-    length a ("100 m");
+```cpp
+length a = 100_m;
+length a ("100 m");
+```
 
 A vector unit can be instantiated also by two different ways. An example for a 3D vector unit is:
 
-    velocity a (100 _m/_s, 10, 50);
-    velocity a ("100 m/s", 10, 50);
+```cpp
+velocity a (100 _m/_s, 10, 50);
+velocity a ("100 m/s", 10, 50);
+```
 
 The recommended way is to use the literals (like _m and _s) for the cases of one dimension, and the string initialization for the cases of two or more dimensions, because, as illustrated on the example, to use two or more literals gives a worst sintaxis.
 
 The value of the unit can also be calculated during initialization, as this example shows:
 
-    density a = 100_m^3/50_g;
+```cpp
+density a = 100_m^3/50_g;
+```
 
 The density of the example will be 2 m^3/g.
 
@@ -87,26 +95,32 @@ The density of the example will be 2 m^3/g.
 ### User-defined functions
 The first additional topic to know about scalar units and vector units is the way to define functions with them. They're always a reference inside the parameters of the function that uses them (or a const-reference):
 
-    void some_function_with_scalar_units(const scalar_unit& a, const scalar_unit& b)
-    {
-        /* ... */
-    }
+```cpp
+void some_function_with_scalar_units(const scalar_unit& a, const scalar_unit& b)
+{
+/* ... */
+}
+```
 
 As seen above, because scalar_unit is an abstract class it has to be declared as a reference inside the function declaration, it can never be instantiated as a normal class. For vector units it's the same:
 
-    void some_function_with_vector_units(const vector_unit& a, const vector_unit& b)
-    {
-        /* ... */
-    }
+```cpp
+void some_function_with_vector_units(const vector_unit& a, const vector_unit& b)
+{
+/* ... */
+}
+```
 
 It's never needed to use scalar_unit_crtp<T> and vector_unit_crtp<T> as a parameter. The reason of that is, besides of those classes being a template-class, the fact that if that's done then auto_scalar and auto_vector will not work inside that function, and those classes are needed if there isn't a specific unit class of some dimension (as length, velocity, as any other unit class are). Because of a similar reason, auto_scalar and auto_vector can't be part of a function signature, because then that function won't allow normal units as length and velocity, to be passed as parameters there.
 
 If it's needed to have a function that works with scalar units and vector units at the same time, it's needed to use a unit class parameter there. An example of that is:
 
-    void some_function_with_vector_and_scalar_units(const unit& a, const unit& b)
-    {
-        /* ... */
-    }
+```cpp
+void some_function_with_vector_and_scalar_units(const unit& a, const unit& b)
+{
+/* ... */
+}
+```
 
 This example function allows both scalar and vector units to be used inside.
 
