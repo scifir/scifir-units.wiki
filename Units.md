@@ -121,7 +121,7 @@ Abbreviations are displayed instead of dimensions. To change abbreviations, chan
 
 ```cpp
 pressure a("100 Pa");
-a.change_dimensions("kg/s2*m2");
+a.change_dimensions("kg/s2*m");
 ```
 
 change_dimensions() also allows to change prefixes in order to use different prefixes:
@@ -132,6 +132,26 @@ a.change_dimensions("cm*m*m");
 ```
 
 ### Arithmetic operations
+Arithmetic operations are done using units and / or number. Preferably, always it's best to use units in order to have clarity with the dimensions being used. Arithmetic operations are quickly explained for both cases in the following example:
+
+```cpp
+// Operations with other units:
+length a = 100_m;
+a += 10_m;
+a -= 5_m;
+wcout << (a + 50_m);
+wcout << (a - 50_m);
+wcout << (a * 50_m);
+wcout << (a / 50_m);
+wcout << (a ^ 2);
+// Operations with numbers:
+a += 10;
+a -= 5;
+a *= 2;
+a /= 3;
+a ^= 5;
+
+All the operators work as math works, excepting ^= with numbers.
 
 ### Comparison operations
 
