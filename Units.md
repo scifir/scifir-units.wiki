@@ -85,51 +85,51 @@ The density of the example will be 2 m^3/g.
 
 The last topic to know about initialization is that dimensions can have more than one prefix at the same time, for example:
 
-'''cpp
+```cpp
 volume a ("10 cm*mm*cm");
-'''
+```
 
 The volume of the example will have dimensions cm*mm*cm, or, when printed, cm2*mm. Comfortably, Units aren't restricted to one prefix at the same time.
 
 ### Display of units
 The display of units is done to an std::ostream class using the classical operator <<. An example for displaying units is:
 
-'''cpp
+```cpp
 length a = 50_m;
 wcout << a << endl; // prints '50 m'
 volume b ("10 cm*mm*cm");
 wcout << b << endl; // prints '10 cm2*mm'
-'''
+```
 
 Always, units are displayed with a number followed by the actual dimensions being used (actual dimensions are covered in the following subsection). As the example of the volume shows, different prefixes are all printed, as needed.
 
 When it's needed a shortcut to print quickly, print() is the best function to use:
 
-'''cpp
+```cpp
 length a = 100_m;
 a.print();
-'''
+```
 
 ### Use of abbreviations
 Abbreviations inside MagickScience allow to use N (of Newton), Pa (of Pascal), Da (from Dalton), and any other abbreviation that science knows. In order to use abbreviations normal dimensions have to be replaced by their respective abbreviation, equally as on math:
 
-'''cpp
+```cpp
 pressure a ("100 Pa");
-'''
+```
 
 Abbreviations are displayed instead of dimensions. To change abbreviations, change_dimensions() is the function to use:
 
-'''cpp
+```cpp
 pressure a("100 Pa");
 a.change_dimensions("kg/s2*m2");
-'''
+```
 
 change_dimensions() also allows to change prefixes in order to use different prefixes:
 
-'''cpp
+```cpp
 volume a ("100 m3");
 a.change_dimensions("cm*m*m");
-'''
+```
 
 ### Arithmetic operations
 
