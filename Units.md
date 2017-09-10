@@ -58,6 +58,17 @@ The header of Units is at the root folder of MagickScience, then it's just neede
 
 It's needed also to have included MagickScience inside the toolchain.
 
+### Unit literals
+Literals of units are implemented for dimensions and abbreviations, including all the known prefixes they can have. An example of literals is the following:
+
+```cpp
+10_m;
+100_N;
+50_km/20_MPa;
+```
+
+Literals of units can be used to initialize units (as is their most common use), math expressions, conditional expressions (inside if statements), as parameters to functions that request a unit. Literals provide a very clean syntax to work with units, so use literals always you can, cause it's the most flexible way to program a big software that requires scientific calculations inside it.
+
 ### Initialization
 A scalar unit can be instantiated by two different ways:
 
