@@ -37,11 +37,15 @@ using namespace physics::units;
 /* ... */
 length a = 100_m;
 length b = 50_m;
-wcout << (a + b);
-wcout << (a - b);
-wcout << (a * b);
-wcout << (a / b);
-wcout << (a ^ 2);
+wcout << (a + b); // prints '150 m'
+wcout << (a + 20_m); // prints '120 m'
+wcout << (a - b); // prints '50 m'
+wcout << (a - 10_m); // prints '90 m'
+wcout << (a * b); // prints '5.000 m2'
+wcout << (a * 5_m); // prints '500 m2'
+wcout << (a / b); // prints '2 [empty]'
+wcout << (a / 2_m); // prints '50 [empty]'
+wcout << (a ^ 2); // prints '10.000 m2'
 ```
 
 The output will be, as can be deduced: 150 [m], 50 [m], 5000 [m2], 2 [empty], 10000 [m2]. The sum, substraction, multiplication, division and pow give for scalar units the expected result that is already defined on science, it doesn't change. vector units also gives the sum, substraction, dot product and cross product of vectors defined inside math.
@@ -113,6 +117,7 @@ length a = 10_m;
 length b = 5_m;
 area c (a * b); // gives an area with dimensions m2
 area d (a * b,"cm2"); // gives an area with dimensions cm2
+```
 
 ### Display of units
 The display of units is done to an std::ostream class using the classical operator <<. An example for displaying units is:
@@ -131,6 +136,13 @@ When it's needed a shortcut to print quickly, print() is the best function to us
 ```cpp
 length a = 100_m;
 a.print();
+```
+
+Empty dimensions are displayed [empty], as the following example shows:
+
+```cpp
+length a = 100_m;
+wcout << (a / 20_m); // prints '5 [empty]'
 ```
 
 ### Use of abbreviations
@@ -213,6 +225,19 @@ velocity a ("50 m/s");
 if (a < "100 m/s")
 {
     wcout << "a is slower than 100 m/s";
+}
+```
+
+### Testing empty dimensions
+To know if a unit has empty dimensions, the function empty_dimensions() is used:
+
+```cpp
+length a ("50 m");
+length b ("20 m");
+auto_scalar c = a / b;
+if (c.empty_dimensions())
+{
+    /* some code here */
 }
 ```
 
