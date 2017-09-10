@@ -67,7 +67,9 @@ Literals of units are implemented for dimensions and abbreviations, including al
 50_km/20_MPa;
 ```
 
-Literals of units can be used to initialize units (as is their most common use), math expressions, conditional expressions (inside if statements), as parameters to functions that request a unit. Literals provide a very clean syntax to work with units, so use literals always you can, cause it's the most flexible way to program a big software that requires scientific calculations inside it.
+Literals of units can be used to initialize units (as is their most common use), math expressions, conditional expressions (inside if statements), as parameters to functions that request a unit.
+
+Literals provide a very clean syntax to work with units, so use literals always you can, cause it's the most flexible way to program a big software that requires scientific calculations inside it.
 
 ### Initialization
 A scalar unit can be instantiated by two different ways:
@@ -215,6 +217,15 @@ if (a < "100 m/s")
 ```
 
 ### Conversion of non-SI units
+Units have a conversion feature to work with data that doesn't has SI dimensions. England units, among other systems, are supported. An example of a conversion is the following:
+
+```cpp
+length a ("100 in");
+```
+
+When performing a conversion, the dimension is automatically converted to their SI counterpart, and because of that reason the cause never has two dimensions system in their result, it only has one.
+
+A list of all the supported conversion is provided inside the reference at the last of this chapter.
 
 ### User-defined functions
 The first additional topic to know about scalar units and vector units is the way to define functions with them. They're always a reference inside the parameters of the function that uses them (or a const-reference):
@@ -249,9 +260,54 @@ void some_function_with_vector_and_scalar_units(const unit& a, const unit& b)
 This example function allows both scalar and vector units to be used inside.
 
 ### Creation of new units
+To create new units, two macros have been created for scalar units, and two macros have been created for vector units. The following example illustrates it:
 
-## Abbreviations list
+```cpp
+SCALAR_UNIT_HPP(unit_name); // inside a .hpp file
+VECTOR_UNIT_HPP(unit_name); // also inside a .hpp file
+/* ... */
+SCALAR_UNIT_CPP(unit_name,"dimensions_string"); // inside the .cpp file counterpart
+VECTOR_UNIT_CPP(unit_name,"dimensions_string"); // also inside the .cpp file counterpart
+```
 
-## Units list
+The dimensions_string has to be on the same format as the display of units, adding a number that represent the scale of the dimension after the symbol of it.
 
-## Conversion list
+The macros has also been define to allow to define new functions specific for the new units, that doesn't have meaning for other units. Those macros are the following:
+
+```cpp
+SCALAR_UNIT_HPP_BEGIN(unit_name);
+    void some_function() const;
+SCALAR_UNIT_HPP_END();
+
+VECTOR_UNIT_HPP_BEGIN(unit_name);
+    void some_other_function() const;
+VECTOR_UNIT_HPP_END();
+
+/* ... */
+
+SCALAR_UNIT_CPP(unit_name,"dimensions_string");
+
+void unit_name::some_function() const
+{
+    /* implementation of the function */
+}
+
+VECTOR_UNIT_CPP(unit_name,"dimensions_string");
+
+void unit_name::some_other_function() const
+{
+    /* implementation of the function */
+}
+```
+
+User-defined units, as any other C++ object, can have any number of member-functions and member-variables defined using those macros, and so the user has no limit to create the units he needs, whatever that need is.
+
+## Reference
+
+### Abbreviations list
+
+### Literals list
+
+### Units list
+
+### Conversion list
