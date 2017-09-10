@@ -125,11 +125,11 @@ Not necessarily there exist a unit for every dimensional case. There are infinit
 In those cases, auto_unit, auto_scalar and auto_vector are the solution, which are special classes that provides automatic initialization of any dimension:
 
 ```cpp
-auto_scalar a = 100_m*50_s/2000_MPa;
-auto_vector b = (100_m*50_s/2000_MPa,10,150);
+auto_scalar a = 100_m * 50_s / 2000_MPa;
+auto_vector b = (100_m * 50_s / 2000_MPa,10,150);
 ```
 
-Here, a is a scalar_unit class and b a vector_unit class that will have the dimensions of the expression 100_m*50_s/2000_MPa given to initialize it.
+Here, a is a scalar_unit class and b a vector_unit class that will have the dimensions of the expression 100_m * 50_s / 2000_MPa given to initialize it.
 
 auto_unit is not a class intended to be used if the result can be solved by auto_scalar or auto_vector, because auto_unit inherits directly from unit and isn't considered an scalar_unit or a vector_unit class, as auto_scalar (which is a scalar_unit) and auto_vector (which is a vector_unit).
 
