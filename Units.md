@@ -73,7 +73,9 @@ velocity a (100 _m/_s, 10, 50);
 velocity a ("100 m/s", 10, 50);
 ```
 
-The recommended way is to use the literals (like _m and _s) for the cases of one dimension, and the string initialization for the cases of two or more dimensions, because, as illustrated on the example, to use two or more literals gives a worst sintaxis.
+A vector unit can also be instantiated with one angle in order to have a 2D vector, and with a direction in order to have a 1D vector.
+
+The recommended way to instantiate is to use the literals (like _m and _s) for the cases of one dimension, and the string initialization for the cases of two or more dimensions, because, as illustrated on the example, to use two or more literals gives a worst sintaxis.
 
 The value of the unit can also be calculated during initialization, as this example shows:
 
@@ -83,13 +85,21 @@ density a = 100_m^3/50_g;
 
 The density of the example will be 2 m^3/g.
 
-The last topic to know about initialization is that dimensions can have more than one prefix at the same time, for example:
+Dimensions can have more than one prefix at the same time, which inside this library is called multi-prefixes initialization. For example:
 
 ```cpp
 volume a ("10 cm*mm*cm");
 ```
 
-The volume of the example will have dimensions cm*mm*cm, or, when printed, cm2*mm. Comfortably, Units aren't restricted to one prefix at the same time.
+The volume of the example will have dimensions cm*mm*cm, or, when printed, cm2*mm. Comfortably, Units aren't restricted to one prefix at the same time. This multi-prefixes initialization can be used for both scalar and vector units.
+
+Finally, units can be initialized with a different prefixes than the one that the operation gives. For example:
+
+```cpp
+length a = 10_m;
+length b = 5_m;
+area c (a * b); // gives an area with dimensions m2
+area d (a * b,"cm2"); // gives an area with dimensions cm2
 
 ### Display of units
 The display of units is done to an std::ostream class using the classical operator <<. An example for displaying units is:
@@ -139,21 +149,59 @@ Arithmetic operations are done using units and / or number. Preferably, always i
 length a = 100_m;
 a += 10_m;
 a -= 5_m;
-wcout << (a + 50_m);
-wcout << (a - 50_m);
-wcout << (a * 50_m);
-wcout << (a / 50_m);
-wcout << (a ^ 2);
+wcout << (a + 50_m); // outputs '150 m'
+wcout << (a - 50_m); // outputs '50 m'
+wcout << (a * 50_m); // outputs '5000 m2'
+wcout << (a / 50_m); // outputs '2 [empty]'
+wcout << (a ^ 2); // outputs '10.000 m2'
 // Operations with numbers:
 a += 10;
 a -= 5;
 a *= 2;
 a /= 3;
 a ^= 5;
+```
 
-All the operators work as math works, excepting ^= with numbers.
+All the operators work as math works, excepting ^= with numbers. The operators *=, /= and ^= aren't defined for units with units, because if they where, they would be changing the dimensions of the initial unit, which isn't the intention of the library, which at the opposite, provides dimensions-safety.
 
 ### Comparison operations
+Comparison operations of units are done using the classical comparison operators of C++: ==, !=, <, >, <=, >=. Comparison operations can be done with units using the same literals of initialization, as the following example shows:
+
+```cpp
+length a = 10_m;
+if (a < 20_m)
+{
+    wcout << "a is shorter than 20 m";
+}
+if (a == 10_m)
+{
+    wcout << "a is equal to 10 m";
+}
+if (a > 5_m)
+{
+    wcout << "a is larger than 5 m";
+}
+```
+
+Comparison operations are intented do be done always with other units, not with numbers, in order to always have dimensions compared to other dimensions, otherwise an error with prefixes can happen, and the program then can give an unespected behavior. For that reason, comparison of units with numbers hasn't been implemented, and then the following code will not compile:
+
+```cpp
+length a = 10_m;
+if (a < 20) // gives error at compile-time because the operator < (const unit&,int) is not implemented
+{
+    wcout << "a is shorther than 20 m";
+}
+```
+
+Comparison operations can be done with strings if there's more than one dimension in the unit to compare on. The following example demonstrates it:
+
+```cpp
+velocity a ("50 m/s");
+if (a < "100 m/s")
+{
+    wcout << "a is slower than 100 m/s";
+}
+```
 
 ### Conversion of non-SI units
 
