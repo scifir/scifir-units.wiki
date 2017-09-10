@@ -119,6 +119,22 @@ area c (a * b); // gives an area with dimensions m2
 area d (a * b,"cm2"); // gives an area with dimensions cm2
 ```
 
+### Automatic dimensions
+Not necessarily there exist a unit for every dimensional case. There are infinite cases on which the final dimension of a math calculation isn't covered by any unit provided by the library and, although as the final section of this document explains, new units of any dimension can be easily created with just two lines of code, not necessarily it's comfortable to create a new unit for every new math calculation done that doesn't has a unit with the proper dimensions.
+
+In those cases, auto_unit, auto_scalar and auto_vector are the solution, which are special classes that provides automatic initialization of any dimension:
+
+```cpp
+auto_scalar a = 100_m*50_s/2000_MPa;
+auto_vector b = (100_m*50_s/2000_MPa,10,150);
+```
+
+Here, a is a scalar_unit class and b a vector_unit class that will have the dimensions of the expression 100_m*50_s/2000_MPa given to initialize it.
+
+auto_unit is not a class intended to be used if the result can be solved by auto_scalar or auto_vector, because auto_unit inherits directly from unit and isn't considered an scalar_unit or a vector_unit class, as auto_scalar (which is a scalar_unit) and auto_vector (which is a vector_unit).
+
+A final consideration is that auto_scalar, auto_vector and auto_unit cannot change from dimensions once they are initialized, they can only change prefixes and abbreviations with the change_dimensions() function, as any other unit (of which no one can change their real dimensions).
+
 ### Display of units
 The display of units is done to an std::ostream class using the classical operator <<. An example for displaying units is:
 
