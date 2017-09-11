@@ -48,7 +48,7 @@ wcout << (a / 2_m); // prints '50 [empty]'
 wcout << (a ^ 2); // prints '10.000 m2'
 ```
 
-The output will be, as can be deduced: 150 [m], 50 [m], 5000 [m2], 2 [empty], 10000 [m2]. The sum, substraction, multiplication, division and pow give for scalar units the expected result that is already defined on science, it doesn't change. vector units also gives the sum, substraction, dot product and cross product of vectors defined inside math.
+The sum, substraction, multiplication, division and pow give for scalar units the expected result that is already defined on science, it doesn't change. vector units also gives the sum, substraction, dot product and cross product of vectors defined inside math.
 
 There are more characteristics for scalar units and vector units: assignment operators (+=, -=, etc), comparison operators (<, >, <=, ==, etc), increment / decrement, abbreviations, unit conversion, among many others, all explained later.
 
