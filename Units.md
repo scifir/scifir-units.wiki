@@ -105,7 +105,7 @@ The density of the example will be 2 m^3/g.
 Dimensions can have more than one prefix at the same time, which inside this library is called multi-prefixes initialization. For example:
 
 ```cpp
-volume a ("10 cm*mm*cm");
+volume a ("10 cm * mm * cm");
 ```
 
 The volume of the example will have dimensions cm*mm*cm, or, when printed, cm2*mm. Comfortably, Units aren't restricted to one prefix at the same time. This multi-prefixes initialization can be used for both scalar and vector units.
@@ -172,14 +172,14 @@ Abbreviations are displayed instead of dimensions. To change abbreviations, chan
 
 ```cpp
 pressure a("100 Pa");
-a.change_dimensions("kg/s2*m");
+a.change_dimensions("kg / s2 * m");
 ```
 
 change_dimensions() also allows to change prefixes in order to use different prefixes:
 
 ```cpp
 volume a ("100 m3");
-a.change_dimensions("cm*m*m");
+a.change_dimensions("cm * m * m");
 ```
 
 ### Arithmetic operations
