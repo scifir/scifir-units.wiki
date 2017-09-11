@@ -16,7 +16,7 @@ In general terms, Units is composed of the following structure of classes:
 ## Basic units and dimensions
 Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. There are all the basic units covered for that purpose, and are the following:
 
-| Units       | Dimensions | Type   |
+| Basic unit  | Dimensions | Type   |
 | ----------- | :--------: | :----: |
 | length      | m          | scalar |
 | mass        | g          | scalar |
