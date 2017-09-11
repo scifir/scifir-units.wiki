@@ -97,7 +97,7 @@ The recommended way to instantiate is to use the literals (like _m and _s) for t
 The value of the unit can also be calculated during initialization, as this example shows:
 
 ```cpp
-density a = 100_m^3/50_g;
+density a = 100_m ^ 3 / 50_g;
 ```
 
 The density of the example will be 2 m^3/g.
