@@ -307,7 +307,9 @@ To create new units, two macros have been created for scalar units, and two macr
 ```cpp
 SCALAR_UNIT_HPP(unit_name); // inside a .hpp file
 VECTOR_UNIT_HPP(unit_name); // also inside a .hpp file
+
 /* ... */
+
 SCALAR_UNIT_CPP(unit_name,"dimensions_string"); // inside the .cpp file counterpart
 VECTOR_UNIT_CPP(unit_name,"dimensions_string"); // also inside the .cpp file counterpart
 ```
