@@ -68,7 +68,7 @@ Literals of units are implemented for dimensions and abbreviations, including al
 ```cpp
 10_m;
 100_N;
-50_km/20_MPa;
+50_km / 20_MPa;
 ```
 
 Literals of units can be used to initialize units (as is their most common use), math expressions, conditional expressions (inside if statements), as parameters to functions that request a unit.
@@ -86,7 +86,7 @@ length a ("100 m");
 A vector unit can be instantiated also by two different ways. An example for a 3D vector unit is:
 
 ```cpp
-velocity a (100 _m/_s, 10, 50);
+velocity a (100 _m / _s, 10, 50);
 velocity a ("100 m/s", 10, 50);
 ```
 
@@ -188,8 +188,9 @@ Arithmetic operations are done using units and / or number. Preferably, always i
 ```cpp
 // Operations with other units:
 length a = 100_m;
-a += 10_m;
-a -= 5_m;
+a += 10_m; // adds 10 meters
+a -= 5_m; // substracts 5 meters
+a = 200_m; // a now represents 200 meters
 wcout << (a + 50_m); // outputs '150 m'
 wcout << (a - 50_m); // outputs '50 m'
 wcout << (a * 50_m); // outputs '5000 m2'
