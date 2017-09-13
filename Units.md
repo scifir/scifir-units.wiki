@@ -245,14 +245,24 @@ if (a < "100 m/s")
 }
 ```
 
-### Testing empty dimensions
-To know if a unit has empty dimensions, the function empty_dimensions() is used:
+### Testing dimensions
+To know if a unit has some set of dimensions, the function has_dimensions() is used, which receives as parameter a well-formatted dimension structure string, identical to the one used for initialization:
+
+```cpp
+length a ("50 m");
+if (a.has_dimensions("s"))
+{
+    /* this part won't get executed because a has dimensions 'm' */
+}
+```
+
+To know if a unit has empty dimensions, the function has_empty_dimensions() is used:
 
 ```cpp
 length a ("50 m");
 length b ("20 m");
 auto_scalar c = a / b;
-if (c.empty_dimensions())
+if (c.has_empty_dimensions())
 {
     /* some code here */
 }
