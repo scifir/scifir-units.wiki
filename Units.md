@@ -358,6 +358,11 @@ User-defined units, as any other C++ object, can have any number of member-funct
 
 ## Reference
 
+### Prefixes list
+All the SI prefixes are supported, listed here:
+
+
+
 ### Abbreviations list
 The abbreviations supported already inside MagickScience are the following:
 
@@ -401,5 +406,31 @@ The abbreviations supported already inside MagickScience are the following:
 ### Literals list
 
 ### Units list
+The units already defined inside MagickScience are the following:
+
+| Unit          | Represents         | Science          | Dimensions |
+| ------------- | :----------------: | :--------------: | :--------: |
+| Area          | Amount of linear space an object has | Physics - Mechanics | m2 |
+| Volume        | Amount of space an object has | Physics - Mechanics | m3 |
+| Curvature     |  | Physics - Mechanics | 1/m |
+| Distance      | Distance between two points | Physics - Mechanics | m |
+| Velocity      | Change of position with time | Physics - Mechanics | m/s |
+| Acceleration  | Change of velocity with time | Physics - Mechanics | m/s2 |
+| Jerk          |  | Physics - Mechanics | m/s3 |
+| Snap          |  | Physics - Mechanics | m/s4 |
+| Angular velocity | Change of angular position with time | Physics - Mechanics | rad/s |
+| Angular acceleration | Change of angular velocity with time | Physics - Mechanics | rad/s2 |
+| Angular momentum     |  | Physics - Mechanics | m2*kg/s |
+| Impulse       |  | Physics - Mechanics | m*kg/s |
+| Force         |  | Physics - Mechanics | kg*m/s2 |
+| Torque        |  | Physics - Mechanics | kg*m2/s2 |
+| Pressure      |  | Physics - Mechanics | kg/m*s2 |
+| Surface tension |  | Physics - Mechanics | kg/s2 |
+| Stiffness     |  | Physics - Mechanics | kg/s2 |
+| Moment of inertia |  | Physics - Mechanics | m2*kg |
+| Volumetric flow |  | Physics - Mechanics | m3/s |
+| Diffusion coefficient     |  | Physics - Mechanics | m2/s |
+| Compressibility     |  | Physics - Mechanics | m*s2/kg |
+| Hertz         | Cycles             | Physics - Optics | 1/s        |
 
 ### Conversion list
