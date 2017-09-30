@@ -392,7 +392,7 @@ The abbreviations supported already inside MagickScience are the following:
 | Electron-Volt | eV     | Energy             | 1.60217656535 e-19 J |
 | Dalton        | Da     | Atomic mass        | 1.6605388628 e−27 kg |
 | Atomic Mass Unit | amu | Atomic mass        | 1.6605388628 e−27 kg |
-| barn          | b      | Area               | 10^-28 m2  |
+| barn          | b      | Area (nuclear physics) | 10^-28 m2 |
 | Molarity      | M      | Concentration of particles | mol/L |
 | Particles     | particles | Molarity by amount of particles | mol |
 | Parts per million | ppm | Proportion of particles | 1/10^6 g/g |
