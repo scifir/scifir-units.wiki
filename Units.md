@@ -370,30 +370,30 @@ The abbreviations supported already inside MagickScience are the following:
 | Watts         | W      | Power              | kg*m2/s3   |
 | Ampere        | A      | Electric current   | C/s        |
 | Volt          | V      | Electric voltage   | kg*m2/s3*A |
-| Farad         | F      | Electric inductance | s4*A2/kg*m2 |
+| Farad         | F      | Electric capacitance | s4*A2/kg*m2 |
 | Ohm           | Ω      | Electric resistance | kg*m2/s3*A2 |
-| Siemens       | S      |    | s3*A2/kg*m2 |
+| Siemens       | S      | Electrical conductance | s3*A2/kg*m2 |
 | Weber         | Wb     | Electric voltage   | kg*m2/s2*A |
-| Tesla         | T      |    | kg/s2*A |
-| Henry         | H      |  | kg*m2/s2*A2 |
-| Lumen         | lm     |  | cd |
-| Lux           | lx     |  | cd/m2 |
-| Becquerel     | Bq     |  | 1/s |
-| Gray          | Gy     |  | m2/s2 |
-| Sievert       | Sv     |  | m2/s2 |
-| katal         | kat    |  | mol/s |
-| Angstrom      | Å      |  | 1/m10 |
-| Litre         | L      | Fluid volumes | dm3 |
-| Minute        | min    |  | 60s |
-| Hour          | h      |  | 3.600s |
-| Day           | d      |  | 86.400s |
-| Astronomical unit | AU | Universe distances | 149.597.870.700m |
-| Parsec        | pc     |  | 30.856.775.814.913.700m |
-| Electron-Volt | eV     |  | 1.60217656535 e-19 kg*m2/s2 |
-| Dalton        | Da     | Atomic mass | 1.6605388628 e−27 kg |
-| Atomic Mass Unit | amu | Atomic mass | 1.6605388628 e−27 kg |
-| barn          | b      |  | 10^-28 m2 |
-| Molarity      | M      |  | mol/L |
+| Tesla         | T      | Magnetic flux      | kg/s2*A    |
+| Henry         | H      | Electric inductance | kg*m2/s2*A2 |
+| Lumen         | lm     | Luminous flux      | cd         |
+| Lux           | lx     | Illuminance        | cd/m2      |
+| Becquerel     | Bq     | Radioactivity      | 1/s        |
+| Gray          | Gy     | Ionizing radiation | m2/s2      |
+| Sievert       | Sv     | Ionizing radiation | m2/s2      |
+| katal         | kat    | Catalytic Activity | mol/s      |
+| Angstrom      | Å      | Length             | 1/m10      |
+| Litre         | L      | Fluid volumes      | dm3        |
+| Minute        | min    | Time               | 60s        |
+| Hour          | h      | Time               | 3.600s     |
+| Day           | d      | Time               | 86.400s    |
+| Astronomical unit | AU | Universe distance  | 149.597.870.700m |
+| Parsec        | pc     | Universe distance  | 30.856.775.814.913.700m |
+| Electron-Volt | eV     | Energy             | 1.60217656535 e-19 J |
+| Dalton        | Da     | Atomic mass        | 1.6605388628 e−27 kg |
+| Atomic Mass Unit | amu | Atomic mass        | 1.6605388628 e−27 kg |
+| barn          | b      | Area               | 10^-28 m2  |
+| Molarity      | M      | Concentration of particles | mol/L |
 | Particles     | particles | Molarity by amount of particles | mol |
 | Parts per million | ppm | Proportion of particles | 1/10^6 g/g |
 | Parts per billion | ppb | Proportion of particles | 1/10^9 g/g |
