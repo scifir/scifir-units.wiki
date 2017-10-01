@@ -425,8 +425,6 @@ The abbreviations supported already inside MagickScience are the following:
 | Parts per million | ppm | Proportion of particles | 1/10^6 g/g |
 | Parts per billion | ppb | Proportion of particles | 1/10^9 g/g |
 
-### Literals list
-
 ### Units list
 The units already defined inside MagickScience are the following:
 
