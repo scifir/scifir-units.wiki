@@ -493,5 +493,28 @@ The units already defined inside MagickScience are the following:
 | Spectral radiance |  | Scalar | Physics - Radiometry | kg/m*s3 |
 | Radiant flux  |  | Vector | Physics - Radiometry | kg*m2/s3 |
 | Spectral flux |  | Vector | Physics - Radiometry | kg*m/s3 |
+| Density |  | Scalar | Chemistry - General | g/m3 |
+| Viscosity |  | Scalar | Chemistry - General | m2/s |
+| Specific volume |  | Scalar | Chemistry - General | m3/g |
+| Specific heat capacity |  | Scalar | Chemistry - General | m2/s2*K |
+| Specific entropy |  | Scalar | Chemistry - General | m2/s2*K |
+| Specific energy |  | Scalar | Chemistry - General | m2/s2 |
+| Molar volume |  | Scalar | Chemistry - General | m3/mol |
+| Molar mass |  | Scalar | Chemistry - General | g/mol |
+| Molar heat capacity |  | Scalar | Chemistry - General | m2*g/s2*K*mol |
+| Molar enthalpy |  | Scalar | Chemistry - General | m2*g/s2*mol |
+| Molar entropy |  | Scalar | Chemistry - General | m2*g/s2*K*mol |
+| Molar energy |  | Scalar | Chemistry - General | m2*g/s2*mol |
+| Molar conductivity |  | Scalar | Chemistry - General | s3*A2/g*mol |
+| Energy density |  | Scalar | Chemistry - General | g/m*s2 |
+| Molarity |  | Scalar | Chemistry - General | mol/m3 |
+| Molality |  | Scalar | Chemistry - General | mol/g |
+| Concentration |  | Scalar | Chemistry - General | g/g |
+| Linear mass density |  | Scalar | Chemistry - General | g/m |
+| Area density |  | Scalar | Chemistry - General | g/m2 |
+| Dynamic viscosity |  | Scalar | Chemistry - General | g/m*s |
+| Mass flow rate |  | Scalar | Chemistry - General | g/s |
+| Catalytic activity |  | Scalar | Chemistry - General | kat |
+| Catalytic efficiency |  | Scalar | Chemistry - Biochemistry | m3/s*mol |
 
 ### Conversion list
