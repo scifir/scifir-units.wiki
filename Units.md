@@ -541,7 +541,9 @@ The units already defined inside MagickScience are the following:
 | Transfer speed | Amount of bytes transferred per time | Scalar | Informatics | B/s |
 
 ### Conversion list
-All the conversions already supported inside MagickScience Units are listed as follows. If you want to contribute with a new conversion that isn't yet supported, you can email us as shortly explained here: [Contributing to MagickScience](https://github.com/Iarfen/MagickScience/blob/master/CONTRIBUTING.md)
+All the conversions already supported inside MagickScience Units are listed as follows.
+
+If you want to contribute with a new conversion that isn't yet supported, you can email us as shortly explained here: [Contributing to MagickScience](https://github.com/Iarfen/MagickScience/blob/master/CONTRIBUTING.md)
 
 | Conversion  | Symbol | SI unit    |
 | ----------- | :----: | :--------: |
