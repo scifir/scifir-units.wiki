@@ -389,11 +389,11 @@ The abbreviations supported already inside MagickScience are the following:
 | katal         | kat    | Catalytic Activity | mol/s      |
 | Angstrom      | Å      | Length             | 1/m10      |
 | Litre         | L      | Fluid volumes      | dm3        |
-| Minute        | min    | Time               | 60s        |
-| Hour          | h      | Time               | 3.600s     |
-| Day           | d      | Time               | 86.400s    |
-| Astronomical unit | AU | Universe distance  | 149.597.870.700m |
-| Parsec        | pc     | Universe distance  | 30.856.775.814.913.700m |
+| Minute        | min    | Time               | 60 s        |
+| Hour          | h      | Time               | 3.600 s     |
+| Day           | d      | Time               | 86.400 s    |
+| Astronomical unit | AU | Universe distance  | 149.597.870.700 m |
+| Parsec        | pc     | Universe distance  | 30.856.775.814.913.700 m |
 | Electron-Volt | eV     | Energy             | 1.60217656535 e-19 J |
 | Dalton        | Da     | Atomic mass        | 1.6605388628 e−27 kg |
 | Atomic Mass Unit | amu | Atomic mass        | 1.6605388628 e−27 kg |
@@ -516,6 +516,6 @@ The units already defined inside MagickScience are the following:
 | Mass flow rate |  | Scalar | Chemistry - General | g/s |
 | Catalytic activity |  | Scalar | Chemistry - General | kat |
 | Catalytic efficiency |  | Scalar | Chemistry - Biochemistry | m3/s*mol |
-| Transfer speed |  | Scalar | Chemistry - General | B/s |
+| Transfer speed | Amount of bytes transferred per time | Scalar | Informatics | B/s |
 
 ### Conversion list
