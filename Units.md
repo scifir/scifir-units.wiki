@@ -14,7 +14,7 @@ In general terms, Units is composed of the following structure of classes:
 * **auto_vector:** inherits auto_unit and vector_unit.
 * **unit_crtp\<T\>:** inherits from unit and adds the static variables of dimensions to be usable by unit classes.
 * **scalar_unit_crtp\<T\>:** used to create new scalar units, to evade to use auto_scalar in order to save some memory. Explained below.
-* **vector_unit_crtp\<T\>:** as scalar_unit_crtp<T> but used for vector units.
+* **vector_unit_crtp\<T\>:** as scalar_unit_crtp\<T\> but used for vector units.
 
 ## Basic units and dimensions
 Units allows to create distance, length, mole, velocity, and any other scalar unit and vector unit that exists on science. There are all the basic units covered for that purpose, and are the following:
