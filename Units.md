@@ -616,8 +616,8 @@ If you want to contribute with a new conversion that isn't yet supported, you ca
 | Kilowatt-hour | kWh | 3.600.000 J |
 | Horsepower | HP | 0.7355 kW |
 | Horsepower | hp | 0.7457 kW |
-| Celsius | °C | 1 K |
-| Fahrenheit | °F | 5/9 K |
+| Celsius scale | °C | 1 K |
+| Fahrenheit scale | °F | 5/9 K |
 | Bit | bit | 1/8 B |
 | kBit | kbit | 125 B |
 | MBit | Mbit | 125 kB |
