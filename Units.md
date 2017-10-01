@@ -357,6 +357,7 @@ void unit_name::some_other_function() const
 User-defined units, as any other C++ object, can have any number of member-functions and member-variables defined using those macros, and so the user has no limit to create the units he needs, whatever that need is.
 
 ## Reference
+All the topics to know about MagickScience Units are listed here, including all prefixes, abbreviations, literals, units and conversions.
 
 ### Prefixes list
 All the SI prefixes are supported, listed here:
@@ -540,3 +541,18 @@ The units already defined inside MagickScience are the following:
 | Transfer speed | Amount of bytes transferred per time | Scalar | Informatics | B/s |
 
 ### Conversion list
+All the conversions already supported inside MagickScience Units are listed as follows. If you want to contribute with a new conversion that isn't yet supported, you can email us as shortly explained here: [Contributing to MagickScience](https://github.com/Iarfen/MagickScience/blob/master/CONTRIBUTING.md)
+
+| Conversion  | Symbol | SI unit    |
+| ----------- | :----: | :--------: |
+| Hectare     | ha     | 1 hm2      |
+| Light-Year  | ly     | 63.241 AU  |
+| Dyne        | dyn    | 0.00001 N  |
+| Barye       | Ba     | 0.1 Pa     |
+| Bar         | bar    | 100.000 Pa |
+| Atmosphere  | atm    | 101.325 Pa |
+| mmHg        | mmHg   | 133.322387415 Pa |
+| Torricelli  | Torr   | 101325 / 760 Pa  |
+| Inches      | in     | 25.4 mm |
+| Inches      | inch   | 25.4 mm |
+
