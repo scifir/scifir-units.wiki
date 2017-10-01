@@ -473,6 +473,25 @@ The units already defined inside MagickScience are the following:
 | Magnetomotive force |  | Vector | Physics - Electromagnetism | A |
 | Magnetic susceptibility |  | Scalar | Physics - Electromagnetism | A2*s2/kg*m |
 | Specific angular momentum |  | Vector | Physics - Astronomy | m2/s |
-| Hertz         | Cycles             |  | Physics - Optics | 1/s        |
+| Wavenumber |  | Scalar | Physics - Waves | 1/m |
+| Frequency  |  | Scalar | Physics - Waves | 1/m |
+| Optical power |  | Scalar | Physics - Optics | 1/m |
+| Luminance |  | Scalar | Physics - Optics | cd/m2 |
+| Illuminance |  | Scalar | Physics - Optics | lx |
+| Luminous flux |  | Scalar | Physics - Optics | lm |
+| Luminous energy |  | Scalar | Physics - Optics | cd*sr*s |
+| Luminous exposure |  | Scalar | Physics - Optics | cd*sr*s/m2 |
+| Luminous efficacy |  | Scalar | Physics - Optics | lm/W |
+| Ionizing radiation |  | Scalar | Physics - Optics | A*s/kg |
+| Absorbed dose |  | Scalar | Physics - Optics | m2/s3 |
+| Radioactivity |  | Scalar | Physics - Radiometry | Bq |
+| Irradiance    |  | Vector | Physics - Radiometry | kg/s3 |
+| Radiant exposure |  | Vector | Physics - Radiometry | kg/s2 |
+| Radiant intensity |  | Scalar | Physics - Radiometry | kg*m2/s3 |
+| Spectral intensity |  | Scalar | Physics - Radiometry | kg*m/s3 |
+| Radiance      |  | Scalar | Physics - Radiometry | kg/s3 |
+| Spectral radiance |  | Scalar | Physics - Radiometry | kg/m*s3 |
+| Radiant flux  |  | Vector | Physics - Radiometry | kg*m2/s3 |
+| Spectral flux |  | Vector | Physics - Radiometry | kg*m/s3 |
 
 ### Conversion list
