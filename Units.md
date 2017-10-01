@@ -408,29 +408,71 @@ The abbreviations supported already inside MagickScience are the following:
 ### Units list
 The units already defined inside MagickScience are the following:
 
-| Unit          | Represents         | Science          | Dimensions |
-| ------------- | :----------------: | :--------------: | :--------: |
-| Area          | Amount of linear space an object has | Physics - Mechanics | m2 |
-| Volume        | Amount of space an object has | Physics - Mechanics | m3 |
-| Curvature     |  | Physics - Mechanics | 1/m |
-| Distance      | Distance between two points | Physics - Mechanics | m |
-| Velocity      | Change of position with time | Physics - Mechanics | m/s |
-| Acceleration  | Change of velocity with time | Physics - Mechanics | m/s2 |
-| Jerk          |  | Physics - Mechanics | m/s3 |
-| Snap          |  | Physics - Mechanics | m/s4 |
-| Angular velocity | Change of angular position with time | Physics - Mechanics | rad/s |
-| Angular acceleration | Change of angular velocity with time | Physics - Mechanics | rad/s2 |
-| Angular momentum     |  | Physics - Mechanics | m2*kg/s |
-| Impulse       |  | Physics - Mechanics | m*kg/s |
-| Force         |  | Physics - Mechanics | kg*m/s2 |
-| Torque        |  | Physics - Mechanics | kg*m2/s2 |
-| Pressure      |  | Physics - Mechanics | kg/m*s2 |
-| Surface tension |  | Physics - Mechanics | kg/s2 |
-| Stiffness     |  | Physics - Mechanics | kg/s2 |
-| Moment of inertia |  | Physics - Mechanics | m2*kg |
-| Volumetric flow |  | Physics - Mechanics | m3/s |
-| Diffusion coefficient     |  | Physics - Mechanics | m2/s |
-| Compressibility     |  | Physics - Mechanics | m*s2/kg |
-| Hertz         | Cycles             | Physics - Optics | 1/s        |
+| Unit          | Represents         | Type             | Science          | Dimensions |
+| ------------- | :----------------: | :--------------: | :--------------: | :--------: |
+| Area          | Amount of linear space an object has | Scalar | Physics - Mechanics | m2 |
+| Volume        | Amount of space an object has | Scalar | Physics - Mechanics | m3 |
+| Curvature     |  | Scalar | Physics - Mechanics | 1/m |
+| Distance      | Distance between two points | Scalar | Physics - Mechanics | m |
+| Velocity      | Change of position with time | Vector | Physics - Mechanics | m/s |
+| Acceleration  | Change of velocity with time | Vector | Physics - Mechanics | m/s2 |
+| Jerk          |  | Vector | Physics - Mechanics | m/s3 |
+| Snap          |  | Vector | Physics - Mechanics | m/s4 |
+| Angular velocity | Change of angular position with time | Vector | Physics - Mechanics | rad/s |
+| Angular acceleration | Change of angular velocity with time | Vector | Physics - Mechanics | rad/s2 |
+| Angular momentum     |  | Vector | Physics - Mechanics | m2*kg/s |
+| Impulse       |  | Vector | Physics - Mechanics | m*kg/s |
+| Force         |  | Vector | Physics - Mechanics | kg*m/s2 |
+| Torque        |  | Vector | Physics - Mechanics | kg*m2/s2 |
+| Pressure      |  | Vector | Physics - Mechanics | kg/m*s2 |
+| Surface tension |  | Vector | Physics - Mechanics | kg/s2 |
+| Stiffness     |  | Scalar | Physics - Mechanics | kg/s2 |
+| Moment of inertia |  | Scalar | Physics - Mechanics | m2*kg |
+| Volumetric flow |  | Scalar | Physics - Mechanics | m3/s |
+| Diffusion coefficient     |  | Scalar | Physics - Mechanics | m2/s |
+| Compressibility     |  | Scalar | Physics - Mechanics | m*s2/kg |
+| Energy |  | Scalar | Physics - Thermodynamics | kg*m2/s2 |
+| Action |  | Scalar | Physics - Thermodynamics | kg*m2/s  |
+| Power  |  | Scalar | Physics - Thermodynamics | kg*m2/s3 |
+| Power density       |  | Scalar | Physics - Thermodynamics | kg/m*s3 |
+| Enthalpy            |  | Scalar | Physics - Thermodynamics | kg*m2/s2 |
+| Entropy             |  | Scalar | Physics - Thermodynamics | kg*m2/K*s2 |
+| Heat capacity       |  | Scalar | Physics - Thermodynamics | kg*m2/K*s2 |
+| Heat flux density   |  | Scalar | Physics - Thermodynamics | kg/s3      |
+| Thermal conductivity |  | Scalar | Physics - Thermodynamics | kg*m/K*s3 |
+| Thermal diffusivity |  | Scalar | Physics - Thermodynamics | m2/s |
+| Thermal resistance  |  | Scalar | Physics - Thermodynamics | K*s3/kg*m2 |
+| Thermal expansion coefficient |  | Scalar | Physics - Thermodynamics | 1/K |
+| Temperature gradient |  | Vector | Physics - Thermodynamics | K/m |
+| Energy flux density |  | Scalar | Physics - Thermodynamics | kg/s3 |
+| Electric current    |  | Scalar | Physics - Electromagnetism | A |
+| Voltage             |  | Scalar | Physics - Electromagnetism | V |
+| Electric displacement field |  | Vector | Physics - Electromagnetism | A*s/m2 |
+| Electric charge density     |  | Scalar | Physics - Electromagnetism | A*s/m3 |
+| Electric current density    |  | Scalar | Physics - Electromagnetism | A/m2 |
+| Electric field strength     |  | Vector | Physics - Electromagnetism | Kg*m/A*s3 |
+| Electron mobility   |  | Scalar | Physics - Electromagnetism | A*s2/kg |
+| Inductance          |  | Scalar | Physics - Electromagnetism | H |
+| Electrical conductivity |  | Scalar | Physics - Electromagnetism | A2*s3/kg*m3 |
+| Electric resistance |  | Scalar | Physics - Electromagnetism | Ω |
+| Electric conductance |  | Scalar | Physics - Electromagnetism | F |
+| Capacitance         |  | Scalar | Physics - Electromagnetism | A2*s4/m2*kg |
+| Permittivity        |  | Scalar | Physics - Electromagnetism | A2*s4/kg*m3 |
+| Resistivity         |  | Scalar | Physics - Electromagnetism | kg*m3/A2*s3 |
+| Linear charge density |  | Scalar | Physics - Electromagnetism | A*s/m |
+| Frequency drift |  | Scalar | Physics - Electromagnetism | 1/s2 |
+| Polarization density |  | Scalar | Physics - Electromagnetism | A*s/m2 |
+| Magnetic permeability |  | Scalar | Physics - Electromagnetism | A2*s2/kg*m |
+| Magnetization |  | Scalar | Physics - Electromagnetism | A/m |
+| Magnetic flux |  | Scalar | Physics - Electromagnetism | Wb |
+| Magnetic strength |  | Vector | Physics - Electromagnetism | Wb/m2 |
+| Magnetic moment |  | Vector | Physics - Electromagnetism | A*m2 |
+| Magnetic reluctance |  | Scalar | Physics - Electromagnetism | A2*s2/kg*m2 |
+| Magnetic vector potential |  | Vector | Physics - Electromagnetism | kg*m/A*s2 |
+| Magnetic rigidity |  | Scalar | Physics - Electromagnetism | kg*m/A*s2 |
+| Magnetomotive force |  | Vector | Physics - Electromagnetism | A |
+| Magnetic susceptibility |  | Scalar | Physics - Electromagnetism | A2*s2/kg*m |
+| Specific angular momentum |  | Vector | Physics - Astronomy | m2/s |
+| Hertz         | Cycles             |  | Physics - Optics | 1/s        |
 
 ### Conversion list
