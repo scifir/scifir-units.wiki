@@ -568,3 +568,43 @@ If you want to contribute with a new conversion that isn't yet supported, you ca
 | Gallon (US)  | gal(us) | 3.785 L |
 | Gallon (US)  | gallon(us) | 3.785 L |
 | Fluid ounce (US) | fluid_ounce(us) | 29.5735295641119 mL |
+| Quart (US)  | quart(us) | 0.94635294605158 L |
+| Pint (US)   | pint(us) | 0.47317647302579 L |
+| Gallon (imperial) | gal(imperial) | 4.54609000011111 L |
+| Gallon (imperial) | gallon(imperial) | 4.54609000011111 L |
+| Fluid ounce (imperial) | fluid_ounce(imperial) | 28.4130625006944 mL |
+| Quart (imperial) | quart(imperial) | 1.13652250002778 L |
+| Pint (imperial)  | pint(imperial) | 0.568261250013888 L |
+| Cup (US) | cup(us) | 236.588236512895 mL |
+| Tablespoon (US) | tablespoon(us) | 14.7867647820559 mL |
+| Teaspoon (US)   | teaspoon(us) | 4.92892159401865 mL |
+| Cup (imperial)  | cup(imperial) | 284.130625014338 mL |
+| Tablespoon (imperial) | tablespoon(imperial) | 17.7581640707895 mL |
+| Teaspoon (imperial)   | teaspoon(imperial)   | 5.91938802359649 mL |
+| Cup | cup | 250 mL |
+| Tablespoon | tablespoon | 15.0000000147868 mL |
+| Teaspoon | teaspoon | 5.00000000027252 mL |
+| Barrel (US) | barrel(us) | 119.240471202499 L |
+| Barrel (imperial) | barrel(imperial) | 163.659240008909 L |
+| Barrel (US Fed) | barrel(us_fed) | 117.347765310396 L |
+| Gill (US) | gill(us) | 118.294118256447 mL |
+| Gill (imperial) | gill(imperial) | 142.065312507169 mL |
+| Shot | shot | 44.3602943461678 mL |
+| Ounce | oz  | 28.35 g |
+| Ounce | ounce | 28.35 g |
+| Pound | lb | 0.4536 kg |
+| Pound | pound | 0.4536 kg |
+| Quarter (US) | quarter(us) | 11.3398092595095 kg |
+| Quarter (imperial) | quarter(imperial) | 12.7005863706506 kg |
+| Ton | ton | 1000 kg |
+| Ton (US) | ton(us) | 907.184740760757 kg |
+| Ton (imperial) | ton(imperial) | 1016.04690965205 kg |
+| Stone (US) | stone(us) | 5.66990462975473 kg |
+| Stone (imperial) | stone(imperial) | 6.3502931853253 kg |
+| Quintal | quintal | 100.000000083915 kg |
+| Carat | carat | 0.2 g |
+| Grain | grain | 0.0647989100543398 g |
+| Pound-Force | lbf | 4.448 N |
+| Pound-Force | pound_force | 4.448 N |
+| Ton-Force | tnf | 8.896 kN |
+| Ton-Force | ton_force | 8.896 kN |
