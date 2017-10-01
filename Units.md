@@ -369,18 +369,18 @@ The abbreviations supported already inside MagickScience are the following:
 | Abbreviation  | Symbol | Represents         | Dimensions |
 | ------------- | :----: | :----------------: | :--------: |
 | Hertz         | Hz     | Cycles             | 1/s        |
-| Newton        | N      | Force              | kg*m/s2    |
-| Pascal        | Pa     | Pressure           | kg/m*s2    |
-| Joule         | J      | Energy             | kg*m2/s2   |
-| Watts         | W      | Power              | kg*m2/s3   |
+| Newton        | N      | Force              | g*m/s2    |
+| Pascal        | Pa     | Pressure           | g/m*s2    |
+| Joule         | J      | Energy             | g*m2/s2   |
+| Watts         | W      | Power              | g*m2/s3   |
 | Ampere        | A      | Electric current   | C/s        |
-| Volt          | V      | Electric voltage   | kg*m2/s3*A |
-| Farad         | F      | Electric capacitance | s4*A2/kg*m2 |
-| Ohm           | Ω      | Electric resistance | kg*m2/s3*A2 |
-| Siemens       | S      | Electrical conductance | s3*A2/kg*m2 |
-| Weber         | Wb     | Electric voltage   | kg*m2/s2*A |
-| Tesla         | T      | Magnetic flux      | kg/s2*A    |
-| Henry         | H      | Electric inductance | kg*m2/s2*A2 |
+| Volt          | V      | Electric voltage   | g*m2/s3*A |
+| Farad         | F      | Electric capacitance | s4*A2/g*m2 |
+| Ohm           | Ω      | Electric resistance | g*m2/s3*A2 |
+| Siemens       | S      | Electrical conductance | s3*A2/g*m2 |
+| Weber         | Wb     | Electric voltage   | g*m2/s2*A |
+| Tesla         | T      | Magnetic flux      | g/s2*A    |
+| Henry         | H      | Electric inductance | g*m2/s2*A2 |
 | Lumen         | lm     | Luminous flux      | cd         |
 | Lux           | lx     | Illuminance        | cd/m2      |
 | Becquerel     | Bq     | Radioactivity      | 1/s        |
