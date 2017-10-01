@@ -516,5 +516,6 @@ The units already defined inside MagickScience are the following:
 | Mass flow rate |  | Scalar | Chemistry - General | g/s |
 | Catalytic activity |  | Scalar | Chemistry - General | kat |
 | Catalytic efficiency |  | Scalar | Chemistry - Biochemistry | m3/s*mol |
+| Transfer speed |  | Scalar | Chemistry - General | B/s |
 
 ### Conversion list
