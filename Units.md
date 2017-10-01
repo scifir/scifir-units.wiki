@@ -4,6 +4,8 @@ Units is the name of the module of units of MagickScience. Inside MagickScience,
 The goal of Units is to allow the developer to work with scalar units and vector units without having to concern with all the conversion of dimensions, the projection of the vectors, and any other math related to the common use of units.
 
 In general terms, Units is composed of the following structure of classes:
+![Diagram of MagickScience Units](https://1drv.ms/i/s!AiBH8eQfjBwctGmGhDfU87-Kz326)
+
 * unit (abstract class): base class of units.
 * scalar_unit (abstract class): inherits unit.
 * vector_unit (abstract class): inherits unit and hyper_spherical_coordinates.
