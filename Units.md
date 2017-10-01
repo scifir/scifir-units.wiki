@@ -361,7 +361,28 @@ User-defined units, as any other C++ object, can have any number of member-funct
 ### Prefixes list
 All the SI prefixes are supported, listed here:
 
-
+| Prefix  | Symbol | Factor |
+| ------- | :----: | :----: |
+| Yotta   | Y      | 10^24  |
+| Zetta   | Z      | 10^21  |
+| Exa     | E      | 10^18  |
+| Peta    | P      | 10^15  |
+| Tera    | T      | 10^12  |
+| Giga    | G      | 10^9   |
+| Mega    | M      | 10^6   |
+| kilo    | k      | 10^3   |
+| hecto   | h      | 10^2   |
+| deca    | da     | 10     |
+| deci    | d      | 10^-1  |
+| centi   | c      | 10^-2  |
+| milli   | m      | 10^-3  |
+| micro   | μ      | 10^-6  |
+| nano    | n      | 10^-9  |
+| pico    | p      | 10^-12 |
+| femto   | f      | 10^-15 |
+| atto    | a      | 10^-18 |
+| zepto   | z      | 10^-21 |
+| yocto   | y      | 10^-24 |
 
 ### Abbreviations list
 The abbreviations supported already inside MagickScience are the following:
