@@ -558,4 +558,13 @@ If you want to contribute with a new conversion that isn't yet supported, you ca
 | Torricelli  | Torr   | 101325 / 760 Pa  |
 | Inches      | in     | 25.4 mm |
 | Inches      | inch   | 25.4 mm |
-
+| Foot        | ft     | 0.3048 m |
+| Foot        | foot   | 0.3048 m |
+| Yard        | yd     | 0.9144 m |
+| Yard        | yard   | 0.9144 m |
+| Mile        | mi     | 1.609 km |
+| Mile        | mile   | 1.609 km |
+| Acre        | acre   | 0.4047 hm2 |
+| Gallon (US)  | gal(us) | 3.785 L |
+| Gallon (US)  | gallon(us) | 3.785 L |
+| Fluid ounce (US) | fluid_ounce(us) | 29.5735295641119 mL |
