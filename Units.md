@@ -393,7 +393,7 @@ The abbreviations supported already inside MagickScience are the following:
 
 | Abbreviation  | Symbol | Represents         | Dimensions |
 | ------------- | :----: | :----------------: | :--------: |
-| Hertz         | Hz     | Cycles             | ![equation](1/s)        |
+| Hertz         | Hz     | Cycles             | 1/s       |
 | Newton        | N      | Force              | g*m/s2    |
 | Pascal        | Pa     | Pressure           | g/m*s2    |
 | Joule         | J      | Energy             | g*m2/s2   |
