@@ -1,6 +1,6 @@
 # MagickScience Units v1 (old)
 ## Introduction
-Units is the name of the module of units of MagickScience. Inside MagickScience, it's referred as Units (with the uppercase U), and outside MagickScience it can be referred as MagickScience Units in order to don't use a confuse term.
+Units is the name of the library of units of MagickScience. Inside MagickScience, it's referred as Units (with the uppercase U), and outside MagickScience it can be referred as MagickScience Units in order to don't use a confuse term.
 
 The goal of Units is to allow the developer to work with scalar units and vector units without having to concern with all the conversion of dimensions, the projection of the vectors, and any other math related to the common use of units.
 
