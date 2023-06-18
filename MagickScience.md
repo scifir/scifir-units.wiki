@@ -9,15 +9,14 @@ MagickScience is under development. Actually, the units module, which includes s
 In order to use MagickScience it's needed to already know:
 * C++
 * Boost: variant, data structures, math modules
-* Basics of Autotools
+* Basics of CMake
 * Basics of OpenGL
-* Cairo
 
 All those libraries are required, with a proper programming level of C++, in order to create good scientific projects. Any kind of project can be created if those requirements are fulfilled.
 
 ## Additional libraries
 Additional to the libraries above, to build scientific software and/or scientific machines the following libraries and technologies are recommended to be used in combination with MagickScience:
-* OpenGL in detail
+* OpenGL
 * GSL (GNU Scientific Library)
 * Boost in detail
 * Arduino (or another electronics system)
