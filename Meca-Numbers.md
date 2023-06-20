@@ -1,2 +1,2 @@
 ## Introduction
-Meca Numbers are the name of the number classes used inside MagickScience. They are special, cause they add functionality to normal math numbers, in order to make them more easy to use for some specific purposes. As an example, Angler (angler_number class), is a number specialized in giving angular values.
+Meca Numbers are the name of the number classes used inside MagickScience. They are special, cause they add functionality to normal math numbers, in order to make them more easy to use for some specific purposes. As an example, Angler (angle class), is a number specialized in giving angular values. The angle class gives the possibility to sum between 0 and 360 degrees always.
